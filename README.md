@@ -12,11 +12,11 @@ cosign verify --key hashivault://mon-vault/ma-clé mon-registry/mon-image:latest
 ```
 
 # Installation
-https://blog.sigstore.dev/a-guide-to-running-sigstore-locally-f312dfac0682/
-https://github.com/tstromberg/sigstore-the-local-way
+- https://blog.sigstore.dev/a-guide-to-running-sigstore-locally-f312dfac0682/
+- https://github.com/tstromberg/sigstore-the-local-way
 
-https://github.com/sigstore/helm-charts
-https://github.com/sigstore/cosign
+- https://github.com/sigstore/helm-charts
+- https://github.com/sigstore/cosign
 ```
 helm search repo sigstore
 NAME                            CHART VERSION   APP VERSION     DESCRIPTION
