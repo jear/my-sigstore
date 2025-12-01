@@ -12,7 +12,7 @@ cosign verify --key hashivault://mon-vault/ma-clé mon-registry/mon-image:latest
 ```
 
 # Installation
-
+https://blog.sigstore.dev/a-guide-to-running-sigstore-locally-f312dfac0682/
 https://github.com/tstromberg/sigstore-the-local-way
 
 https://github.com/sigstore/helm-charts
@@ -43,3 +43,7 @@ helm upgrade -n sigstore --create-namespace -i cosigned sigstore/cosigned
 ```
 
 # Integration
+- https://pypi.org/project/sigstore/
+- https://gitlab.com/gitlab-org/software-supply-chain-security/tools/sigstore-local/-/tree/main
+- https://edu.chainguard.dev/open-source/sigstore/policy-controller/how-to-install-policy-controller/
+- ...
