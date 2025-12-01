@@ -19,5 +19,6 @@ sigstore/tsa                    2.0.1           2.0.2           Timestamp Author
 sigstore/tuf                    0.1.28          0.7.25          A framework for securing software update system...
 sigstore/updatetree             0.0.21          0.7.25          Update the status of an existing Trillian tree
 
+helm upgrade -n sigstore --create-namespace -i cosigned sigstore/cosigned
 
 ```
