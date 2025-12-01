@@ -1,5 +1,20 @@
 # my-sigstore
 
+- SLSA ( Supply chain Levels for Software Artifacts )
+  - https://blog.stephane-robert.info/docs/securiser/supply-chain/slsa/
+  - https://blog.stephane-robert.info/post/devops-cosign-rekor-private/
+
+```
+cosign sign --key hashivault://mon-vault/ma-clé mon-registry/mon-image:latest
+
+cosign verify --key hashivault://mon-vault/ma-clé mon-registry/mon-image:latest
+
+```
+
+# Installation
+
+https://github.com/tstromberg/sigstore-the-local-way
+
 https://github.com/sigstore/helm-charts
 
 ```
@@ -19,6 +34,12 @@ sigstore/tsa                    2.0.1           2.0.2           Timestamp Author
 sigstore/tuf                    0.1.28          0.7.25          A framework for securing software update system...
 sigstore/updatetree             0.0.21          0.7.25          Update the status of an existing Trillian tree
 
+
+helm show values sigstore/scaffold > values.yaml
+
+
 helm upgrade -n sigstore --create-namespace -i cosigned sigstore/cosigned
 
 ```
+
+# Integration
