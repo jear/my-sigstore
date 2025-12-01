@@ -44,7 +44,11 @@ helm upgrade -n sigstore --create-namespace -i cosigned sigstore/cosigned
 
 # Integration
 - https://pulpproject.org/pulp_container/docs/user/guides/manage-cosign-signature/
+- https://docs.apps.rancher.io/howto-guides/verify-signatures-with-cosign/
+- https://www.vcluster.com/blog/sigstore-policy-controller-and-vcluster
 - https://pypi.org/project/sigstore/
 - https://gitlab.com/gitlab-org/software-supply-chain-security/tools/sigstore-local/-/tree/main
 - https://edu.chainguard.dev/open-source/sigstore/policy-controller/how-to-install-policy-controller/
+- https://docs.redhat.com/en/documentation/openshift_container_platform/4.20/html/nodes/nodes-sigstore-using#nodes-sigstore-using
+- https://docs.keyfactor.com/signserver/7.0/tutorial-signserver-container-signing-with-cosign
 - ...
